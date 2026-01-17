@@ -1,0 +1,109 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #faf5ff;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 400px;
+    margin: 80px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+h2, h1 {
+    text-align: center;
+    color: #9333ea;
+}
+
+input[type="text"], input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #e9d5ff;
+    border-radius: 6px;
+    margin: 8px 0 15px 0;
+    background: #f9f5ff;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    background: #d946ef;
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background: #c026d3;
+}
+
+.error {
+    color: #ef4444;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.success {
+    color: #10b981;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+a {
+    color: #9333ea;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* DASHBOARD TABLE */
+table {
+    width: 80%;
+    margin: 30px auto;
+    border-collapse: collapse;
+    background: white;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+th, td {
+    padding: 12px;
+    border-bottom: 1px solid #f3e8ff;
+    text-align: center;
+}
+
+th {
+    background: #f3e8ff;
+    color: #6b21a8;
+}
+
+/* CRUD ACTION BUTTONs */
+.edit-btn {
+    padding: 6px 12px;
+    background: #10b981;
+    color: white;
+    border-radius: 5px;
+}
+
+.delete-btn {
+    padding: 6px 12px;
+    background: #ef4444;
+    color: white;
+    border-radius: 5px;
+}
+
+.logout-btn {
+    padding: 8px 15px;
+    background: #9333ea;
+    color: white;
+    border-radius: 5px;
+    margin-top: 15px;
+    display: inline-block;
+}

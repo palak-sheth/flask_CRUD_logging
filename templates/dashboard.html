@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<h1>Dashboard</h1>
+
+<div style="text-align:center;">
+    <a class="logout-btn" href="/logout">Logout</a>
+</div>
+
+<table>
+    <tr>
+        <th>Username</th>
+        <th>Actions</th>
+    </tr>
+
+    {% for u in users %}
+    <tr>
+        <td>{{ u.username if u.username else u['username'] }}</td>
+        <td>
+            <a class="edit-btn" href="/edit/{{ u._id }}">Edit</a>
+            <a class="delete-btn" href="/delete/{{ u._id }}" onclick="return confirm('Delete this user?')">Delete</a>
+        </td>
+    </tr>
+    {% endfor %}
+</table>
+
+<div class="container" style="margin-top:30px;">
+    <h2>Add User</h2>
+    <form method="POST" action="/create">
+        <input type="text" name="username" placeholder="New Username" required>
+        <input type="password" name="password" placeholder="New Password" required>
+        <button type="submit">Create</button>
+    </form>
+</div>
+
+</body>
+</html>

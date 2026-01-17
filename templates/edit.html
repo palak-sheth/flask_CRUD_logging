@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Edit User</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="container">
+    <h2>Edit User</h2>
+
+    <form method="POST">
+        <input type="text" name="username" value="{{ user.username if user.username else user['username'] }}" required>
+        <button type="submit">Update</button>
+    </form>
+
+    <p style="text-align:center;margin-top:10px;">
+        <a href="/dashboard">Back to Dashboard</a>
+    </p>
+</div>
+</body>
+</html>
